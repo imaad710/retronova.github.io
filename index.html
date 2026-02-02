@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Retro Nova</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0f;
+      color: #ffffff;
+      font-family: 'Press Start 2P', monospace;
+    }
+    header {
+      padding: 30px;
+      text-align: center;
+      background: radial-gradient(circle at top, #3a0ca3, #000);
+    }
+    h1 {
+      font-size: 32px;
+      color: #b517ff;
+    }
+    p {
+      font-size: 12px;
+      opacity: 0.8;
+    }
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background: #111;
+      border: 2px solid #3a0ca3;
+      padding: 20px;
+      cursor: pointer;
+      transition: transform 0.2s;
+      text-decoration: none;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      border-color: #b517ff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 10px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>RETRO NOVA</h1>
+  <p>From Pixels to Polygons</p>
+</header>
+
+<section class="games">
+  <a href="https://www.crazygames.com/game/pixel-platformer" target="_blank" class="card">Pixel Platformer</a>
+  <a href="https://www.crazygames.com/game/low-poly-fighter" target="_blank" class="card">Low-Poly Fighter</a>
+  <a href="https://www.crazygames.com/game/retro-racer" target="_blank" class="card">Retro Racer</a>
+  <a href="https://www.crazygames.com/game/arcade-shooter" target="_blank" class="card">Arcade Shooter</a>
+</section>
+
+<footer>
+  © 2026 Retro Nova
+</footer>
+
+</body>
+</html>
+Add homepage
